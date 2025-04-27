@@ -1,8 +1,8 @@
 <html>
 <body>
-<h1>PHP &amp; MySQL CRUD Project – Student Guidelines</h1>
+<h1>PHP &amp; MySQL CRUD Project – Guidelines</h1>
 <h2>Objective:</h2>
-<p>Build a dynamic web application using core PHP and MySQL that includes CRUD (Create, Read, Update, Delete) functionality. This project will help you apply practical web development skills and build a functional database-driven app.</p>
+<p>Create a dynamic web application using core PHP and MySQL that features full CRUD (Create, Read, Update, Delete) operations. This project will allow you to practice your skills and develop a fully functional CRUD operation application.</p>
 <hr>
 <h2>Project Type:</h2>
 <p><strong>Choose your project format:</strong></p>
@@ -10,33 +10,48 @@
 <li>
 <p><strong>Individual Project</strong></p>
 <ul>
-<li>
-<p>1 main table</p>
-</li>
-<li>
-<p>Basic features + file upload + search</p>
-</li>
-<li>
-<p>Suitable for 1 student</p>
-</li>
-</ul>
-</li>
-<li>
-<p><strong>Group Project (Advanced Level)</strong></p>
-<ul>
-<li>
-<p>2–3 related tables with foreign keys</p>
-</li>
-<li>
-<p>Advanced features like dashboard, file upload, filtering</p>
-</li>
-<li>
-<p>Team size: 2–3 students</p>
-</li>
-</ul>
-</li>
-</ol>
-<hr>
+Got it! I’ll add **three more features** to make the project expectations a little more challenging but still doable, especially for intermediate students.
+
+Here's the **improved** version with extra features added:
+
+---
+
+# 📁 **Project Type and Requirements**
+
+You must choose **one** of the following project formats:
+
+---
+
+### 🧑‍💻 **Individual Project (Intermediate Level)**
+
+- Build a complete web application individually.
+- Must include full **CRUD operations**.
+- Implement the following features:
+  - **File upload** (e.g., profile image, product photo)
+  - **Search or filter** functionality
+  - **Pagination** (split long lists into pages)
+  - **Simple login authentication** (optional for extra points)
+  - **Basic input validation** (e.g., required fields, proper formats)
+- Organized and responsive user interface (use CSS or Bootstrap).
+
+---
+
+### 👥 **Group Project (Advanced Level)**
+
+- Team size: **2 to 3 students**.
+- Build a more **complex application** with:
+  - Implement the following features:
+    - **Dashboard** with record summaries (e.g., total users, total products)
+    - **Search and advanced filters** across multiple tables
+    - **File uploads** (e.g., images, files)
+    - **Pagination** for large data sets
+    - **User authentication (login system)** with basic session management
+    - **Input validation and error handling**
+- Use **relational database design** with proper **foreign keys** and **JOIN queries**.
+- Build a clean, professional frontend using Bootstrap or a similar UI framework.
+- Each member must have a **clear and documented role**.
+
+---
 <h2>Sample Project Ideas (Choose or Propose Your Own):</h2>
 <ul>
 <li>
@@ -56,6 +71,9 @@
 </li>
 <li>
 <p>Job Board</p>
+</li>
+<li>
+<p>Or select from the listed project in the Google Classroom</p>
 </li>
 </ul>
 <hr>
@@ -99,15 +117,12 @@
 <p>Use of Bootstrap or a UI library</p>
 </li>
 <li>
-<p>Optional: login system (admin access)</p>
-</li>
-<li>
 <p>Clear division of work among team members</p>
 </li>
 </ul>
 <hr>
 <h2>Weekly Documentary (Required for All):</h2>
-<p><strong>Submit every Friday before 8 PM.</strong><br>
+<p><strong>Submit every Thursday before 9:30 PM.</strong><br>
 <strong>Format: PDF or Word.</strong></p>
 <p>Include:</p>
 <ul>
@@ -174,7 +189,7 @@ Extra Features (search, upload) | 15 | 15
 Code Quality & Structure | 10 | 10
 Dashboard/Statistics | 10 | 10
 UI/UX Design | 10 | 10
-Weekly Documentaries | 15 | 0
+Weekly Documentaries | 15 | 10
 Total | 100 | 100
 <h2>Final Notes:</h2>
 <ul>
